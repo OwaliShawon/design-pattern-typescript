@@ -1,0 +1,19 @@
+{
+  "name": "design-patterns-typescript",
+  "version": "1.0.0",
+  "description": "Learning Design Patterns with TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node",
+    "build": "tsc",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": ["design-patterns", "typescript", "learning"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
